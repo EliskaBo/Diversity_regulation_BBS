@@ -1,6 +1,4 @@
-# Dryad dataset
-
-Dataset DOI: [10.5061/dryad.5dv41nshz](10.5061/dryad.5dv41nshz)
+# Diversity regulation in North American birds
 
 ## Dataset overview
 
