@@ -108,7 +108,7 @@ cor.test(bbs_summed$ext_prob, bbs_summed$ext_prob_nosingl) # 0.94
 text(0.05, 0.27, "r = 0.94", cex = 1.5, col = viridis(6)[1])
 
 ####################################
-# D ext probability ~ col probability - core species and 3-years bins             ZKONTROLOVAT JESTLI FUNGUJE AZ VYTVORIM PRISLUSNE DATASETY
+# D ext probability ~ col probability - core species and 3-years bins             
 ####################################
 
 plot(bbs_3ybins_summed$ext_prob, bbs_3ybins_summed$col_prob, 
